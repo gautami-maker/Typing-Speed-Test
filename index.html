@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="container">
+    <h1>Typing Speed Test</h1>
+
+    <div id="paragraph"></div>
+
+    <textarea
+      id="input"
+      placeholder="Start typing here..."
+    ></textarea>
+
+    <div id="results">
+      <p>Time: <span id="time">0</span>s</p>
+      <p>WPM: <span id="wpm">0</span></p>
+      <p>Accuracy: <span id="accuracy">0</span>%</p>
+    </div>
+
+    <div id="heatmap">
+      <h3>Most Mistyped Characters</h3>
+      <ul id="mistakes"></ul>
+    </div>
+
+    <button id="restart">Restart</button>
+  </div>
+
+  <ul id="mistakes"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
